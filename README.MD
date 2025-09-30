@@ -40,3 +40,4 @@ site_user table
 |3         |'Charles'          |
 
 #### Problem 1: Use the ALTER keyword to add a "lastname" column to the "site_user" table, of type varchar(100).
+ALTER TABLE site_user ADD lastname varchar(100);
